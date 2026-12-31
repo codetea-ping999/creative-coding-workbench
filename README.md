@@ -2,7 +2,7 @@
 
 **13 creative coding repositories, curated by the kind of work they can help with.**
 
-[日本語](README.ja.md) · [Full catalog](docs/CATALOG.en.md) · [Evaluation protocol](docs/REVIEW.md)
+[日本語](README.ja.md) · [Full catalog](docs/CATALOG.en.md) · [Evaluation protocol](docs/REVIEW.md) · [Supplemental 20-title studio routes](docs/STUDIO_ROUTES.md)
 
 This independent workbench resolves the supplied project titles and partial owner/repository links against GitHub, records the exact default-branch README commit, and records a pinned latest stable GitHub Release when available. All 13 titles matched an upstream project by title and owner. No upstream code, model, demo, audio or visual asset was run, installed or copied here.
 

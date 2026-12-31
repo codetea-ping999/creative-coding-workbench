@@ -2,7 +2,7 @@
 
 **クリエイティブ制作の候補13件を、用途・実行環境・ライセンスで選ぶための集約キット。**
 
-[English](README.md) · [日本語カタログ](docs/CATALOG.ja.md) · [評価基準](docs/REVIEW.md)
+[English](README.md) · [日本語カタログ](docs/CATALOG.ja.md) · [評価基準](docs/REVIEW.md) · [追加20件の重複整理と制作ルート](docs/STUDIO_ROUTES.md)
 
 共有された途中までのURLと名称を照合し、13件の正式リポジトリを確認しました。固定SHAのREADME、取得時点の最新安定Release（6件、Latest Releaseを確認できなかった7件）を記録。上流コードや作品、音源、映像、モデルの取得・同梱・実行はしていません。
 
